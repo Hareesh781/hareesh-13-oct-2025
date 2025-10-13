@@ -1,0 +1,25 @@
+import React from 'react'
+
+import { BrowserRouter,Route,Routes } from 'react-router-dom'
+
+import HomePage from './pages/HomePage'
+import Next from './pages/Next'
+
+const App = () => {
+  return (
+    <>
+    <BrowserRouter>
+    <Routes>
+
+    <Route path='/' element={<HomePage/>}/>
+    <Route path='/next' element={<Next/>}/>
+    </Routes>
+
+    </BrowserRouter>
+
+    </>
+    
+  )
+}
+
+export default App
